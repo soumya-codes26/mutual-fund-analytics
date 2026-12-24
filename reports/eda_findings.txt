@@ -1,0 +1,11 @@
+EDA Key Findings
+1. NAV data covers 2022-01-03 to 2026-05-29 for 40 funds.
+2. Latest AUM leader is SBI Mutual Fund with Rs 1,250,000 crore.
+3. SIP inflow reached Rs 31,002 crore in 2025-12-01.
+4. Most transactions are from age group 26-35.
+5. Top state by transactions is Punjab.
+6. City tier split: {'T30': 66.3, 'B30': 33.7}.
+7. Gender split: {'Male': 66.5, 'Female': 33.5}.
+8. Total folios grew from 13.26 crore to 26.12 crore.
+9. Highest 3yr return fund is SBI Small Cap Fund - Regular Plan - Growth at 23.4%.
+10. Largest sector allocation is Banking at 652.3% total weight.
